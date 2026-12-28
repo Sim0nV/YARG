@@ -35,7 +35,7 @@
 ---
 
 > [!NOTE]
-> This is [Sim0nV](https://github.com/Sim0nV)'s personal fork of [YARC-Official/YARG](https://github.com/YARC-Official/YARG). It is not an official YARG release. It tracks the upstream `dev` branch, with these changes:
+> This is my personal fork of [YARC-Official/YARG](https://github.com/YARC-Official/YARG). It tracks the upstream `dev` branch, with these changes:
 >
 > - **Random recommended songs:** the Music Library's recommended songs are picked completely at random (10 by default), instead of favoring most played, favorite, YARG setlist, or not-yet-recommended songs.
 > - **Updated caption:** the section's English caption reads "Refresh List of Random Songs" instead of "Refresh List of Recommended Songs".
