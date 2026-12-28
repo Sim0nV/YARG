@@ -40,9 +40,7 @@ namespace YARG.Menu.MusicLibrary
             HashSet<SongEntry> newEligibleSet = new(newEligibleSongs);
             SongEntry[] songs = new SongEntry[recommendationCount];
             int index = 0;
-            AddMostPlayedSongs(songs, ref index, newEligibleSet);
-            AddFavoriteSongs(songs, ref index, newEligibleSet);
-            AddRandomSongs(songs, ref index, newEligibleSongs);
+            AddRandomSongs(songs, ref index, eligibleSongs);
 
             // If the unseen pool is exhausted, allow songs recommended earlier this session
             // rather than returning fewer recommendations than the filtered library permits.
@@ -104,7 +102,7 @@ namespace YARG.Menu.MusicLibrary
 
         private static void AddRandomSongs(SongEntry[] songs, ref int index, List<SongEntry> eligibleSongs)
         {
-            const float STARTING_RNG = .75f;
+            const float STARTING_RNG = -1f; // Never favor YARG setlist songs
             const float RNG_DECREMENT = .25f;
 
             List<SongEntry> eligibleYargSongs = null;
